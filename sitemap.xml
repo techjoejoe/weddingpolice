@@ -108,8 +108,13 @@
   <!-- EPISODES:START -->
   <url>
     <loc>https://theweddingpolice.com/episodes/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://theweddingpolice.com/episodes/dressed-to-distress-wedding-guest-edition.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://theweddingpolice.com/episodes/social-media-faux-pas-vendor-edition.html</loc>
